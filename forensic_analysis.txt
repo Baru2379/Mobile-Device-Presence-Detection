@@ -1,0 +1,38 @@
+
+======= FORENSIC EVIDENCE ANALYSIS =======
+
+Project: Mobile Device Presence Detection System
+Registered Device: Hiro
+
+Total Records: 22
+Presence Events: 3
+Absence Events: 2
+SEEN Observations: 17
+
+Strongest RSSI: -57 dBm
+Weakest RSSI: -73 dBm
+Average RSSI: -66.00 dBm
+
+First Event UTC: 2026-12-07 12:19:52.002000+00:00
+Last Event UTC: 2026-12-07 12:22:46.305000+00:00
+Observed Duration: 174.30 seconds
+
+========== EVENT TIMELINE ==========
+2026-12-07T12:19:52.002+00:00 | PRESENT | Hiro
+2026-12-07T12:21:04.110+00:00 | ABSENT | Hiro
+2026-12-07T12:21:28.158+00:00 | PRESENT | Hiro
+2026-12-07T12:22:04.227+00:00 | ABSENT | Hiro
+2026-12-07T12:22:34.288+00:00 | PRESENT | Hiro
+
+========== CONCLUSION ==========
+
+The registered BLE advertiser was successfully
+detected, monitored and recorded.
+
+Absence indicates non-observation within the
+configured timeout, not confirmed physical absence.
+
+RSSI indicates received signal strength,
+not exact physical distance.
+
+========================================
